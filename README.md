@@ -23,6 +23,15 @@ The project is CS598 AI Security, Track 3: agent security in the context of NLIP
 the course framework
 [`systemsecurity-uiuc/NLIP-security-extensions`](https://github.com/systemsecurity-uiuc/NLIP-security-extensions).
 
+### Repositories in this project
+
+- **This repository (Design, Experiments & Evaluation):** Contains the overall ToolGuard
+  architecture, the NLIP workspace assistant, the full adversarial evaluation harness and benchmark
+  results, the paper, and the terminal/web demos used to validate the defense.
+- **Pluggable Gateway Service ([`MCP-Tool-Guard/gateway`](https://github.com/MCP-Tool-Guard/gateway)):**
+  A standalone, pluggable gateway product/service built on top of the design and experimental
+  findings from this repository for protecting MCP tool calls in practice.
+
 ## Quick start
 
 Python 3.11 or newer:
